@@ -44,6 +44,10 @@ npx serve .
 
 O projeto está conectado ao Vercel: todo push na branch `main` publica automaticamente em https://inaciogarciabjj.vercel.app/
 
+## Autor
+
+Site criado por [Iury Dias](https://github.com/iurydiascoelho).
+
 ## Contato para parcerias
 
 Responsável: Danilo Garcia Rana (pai)
